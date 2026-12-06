@@ -1,0 +1,69 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://www.pisilinux.org/projeler/pisi/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>picom</Name>
+        <Homepage>https://github.com/yshui/picom</Homepage>
+        <Packager>
+            <Name>Xavi</Name>
+            <Email>x10zxc13@gmail.com</Email>
+        </Packager>
+        <License>MPLv2</License>
+        <License>MIT</License>
+        <IsA>app:gui</IsA>
+        <PartOf>x11.misc</PartOf>
+        <Summary>Lightweight compositor for X11 with GLX, blur and soft shadows</Summary>
+        <Description>picom is a standalone compositor for X11 supporting GLX hardware acceleration, dual-kawase blur, rounded corners, fading and soft shadows.</Description>
+        <Archive sha1sum="cea5f58888dd03a0ba684c1518661b9b9f95e6e6" type="targz">https://kedi.repo.mandrusia.tech/src/picom-13.tar.gz</Archive>
+        <BuildDependencies>
+            <Dependency>meson</Dependency>
+            <Dependency>ninja</Dependency>
+            <Dependency>libX11-devel</Dependency>
+            <Dependency>libxcb-devel</Dependency>
+            <Dependency>xcb-util-devel</Dependency>
+            <Dependency>xcb-util-image-devel</Dependency>
+            <Dependency>xcb-util-renderutil-devel</Dependency>
+            <Dependency>pixman-devel</Dependency>
+            <Dependency>libconfig-devel</Dependency>
+            <Dependency>libev-devel</Dependency>
+            <Dependency>uthash</Dependency>
+            <Dependency>libpcre2-devel</Dependency>
+            <Dependency>libepoxy-devel</Dependency>
+            <Dependency>mesa-devel</Dependency>
+        </BuildDependencies>
+    </Source>
+
+    <Package>
+        <Name>picom</Name>
+        <RuntimeDependencies>
+            <Dependency>libX11</Dependency>
+            <Dependency>xcb-util</Dependency>
+            <Dependency>xcb-util-image</Dependency>
+            <Dependency>xcb-util-renderutil</Dependency>
+            <Dependency>pixman</Dependency>
+            <Dependency>libconfig</Dependency>
+            <Dependency>libev</Dependency>
+            <Dependency>libpcre2</Dependency>
+            <Dependency>libepoxy</Dependency>
+            <Dependency>mesa</Dependency>
+        </RuntimeDependencies>
+        <Files>
+            <Path fileType="executable">/usr/bin</Path>
+            <Path fileType="header">/usr/include</Path>
+            <Path fileType="library">/usr/lib*</Path>
+            <Path fileType="data">/usr/share</Path>
+            <Path fileType="config">/etc</Path>
+            <Path fileType="doc">/usr/share/doc</Path>
+        </Files>
+    </Package>
+
+    <History>
+        <Update release="1">
+            <Date>2026-12-07</Date>
+            <Version>13</Version>
+            <Comment>Initial picom package for Kedi with OpenGL GLX backend enabled.</Comment>
+            <Name>Xavi</Name>
+            <Email>x10zxc13@gmail.com</Email>
+        </Update>
+    </History>
+</PISI>
