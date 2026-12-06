@@ -15,4 +15,5 @@ def install():
     pisitools.dobin("target/release/zuiwm")
     pisitools.dobin("scripts/startzui")
     pisitools.insinto("/usr/share/xsessions", "data/zuiwm.desktop")
+    pisitools.insinto("/usr/share/zuiwm", "data/picom.conf")
     pisitools.dodoc("LICENSE", "README.md")

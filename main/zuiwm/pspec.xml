@@ -13,7 +13,7 @@
         <PartOf>x11.misc</PartOf>
         <Summary>ZuiWM, a light and modern X11 window manager</Summary>
         <Description>ZuiWM is a minimalist X11 window manager with a panel, app menu, system tray and notifications, written in Rust without GTK or Qt. Start it from a text console with startzui.</Description>
-        <Archive sha1sum="405e6054284924169ec64a904f08239f205c8c07" type="targz">https://kedi.repo.mandrusia.tech/src/zuiwm-0.3.0.tar.gz</Archive>
+        <Archive sha1sum="8f3e9f443f329851e29dd94a7431ad9b2df35106" type="targz">https://kedi.repo.mandrusia.tech/src/zuiwm-0.4.0.tar.gz</Archive>
         <BuildDependencies>
             <Dependency>rust</Dependency>
         </BuildDependencies>
@@ -39,6 +39,13 @@
     </Package>
 
     <History>
+        <Update release="8">
+            <Date>2026-12-07</Date>
+            <Version>0.4.0</Version>
+            <Comment>Built-in XRender compositor with dirty-region clipping, 120ms animations toggle, optional GLX picom GPU support, floating Apple Dock, and centered KDE Kickoff start menu.</Comment>
+            <Name>Xavi</Name>
+            <Email>x10zxc13@gmail.com</Email>
+        </Update>
         <Update release="7">
             <Date>2026-12-07</Date>
             <Version>0.3.0</Version>
