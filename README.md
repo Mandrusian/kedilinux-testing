@@ -9,14 +9,42 @@ Testing packages on top of the official `kedi` repo. Signed, key `26F1 618E 90DC
 
 ![Kedi GNU/Linux](static/kedi-logo-white.png)
 
- Kedi GNU/Linux paket tarifleri: OpenRC tabanlı bir Pisi Linux çatalı. Bu depo yalnızca Pisi Linux'tan eklenmiş ve/veya modifiye edilmiş paketleri içerir, ve Kedi GNU/Linux'un ikili deposu stable2.pisilinux.org'un yansımasıdır. Pisi GNU/Linux paket tariflerini https://github.com/pisilinux/main ve https://github.com/pisilinux/core depolarında bulabilirsin.
+# Kedi GNU/Linux
 
- Package recipes for Kedi Linux, an OpenRC-based fork of Pisi Linux. This repository only includes packages that have been added and/or modified from Pisi Linux, and the binary repository contains a mirror of stable2.pisilinux.org. You can view Pisi GNU/Linux's repositories for package recipies at https://github.com/pisilinux/main and https://github.com/pisilinux/core
+> **English** | [Türkçe](#türkçe)
 
-# Kedi GNU/Linux Nedir? What is Kedi GNU/Linux?
+OpenRC-based fork of Pisi GNU/Linux with a simple PID 1 and an LXQt desktop aimed at older, low-end hardware.
 
-Kedi GNU/Linux, OpenRC üzerine kurulu bir Pisi GNU/Linux çatalıdır. Basit bir PID 1 sunar; LXQt masaüstüyle eski ve düşük donanımlı bilgisayarları hedefler.
-Bu depoda, repo.kedilinux.org'daki paketlerin tarifleri (pspec.xml, actions.py) bulunur. O depoyu kullanmak için önce kedi.asc anahtarını root'un anahtarlığına aktarın. Kararlı ISO (Base, ya da LXQt grafiksel kurulumla)iso.kedilinux.org'dan indirebilirsin. Kedi GNU/Linux genç bir projedir ve sorun bulursanız lütfen Issues'da rapor edin.
+---
 
-Kedi GNU/Linux is an OpenRC-based fork of Pisi GNU/Linux. It has a simple PID 1, and its LXQt desktop is aimed at older and low-end computers.
-In this repo, you can find package recipies (pspec.xml, actions.py) for the repository at repo.kedilinux.org. In order to use that repo, first import kedi.asc to your root keyring. Right now, you can download an stable ISO (Base, or LXQt with a graphical installer) from iso.kedilinux.org. Kedi GNU/Linux is still a young project, so please report any issues in the Issues tab. 
+## English
+
+### Overview
+
+* **System:** OpenRC init (`PID 1`) paired with LXQt for low-spec hardware.
+* **This Repository:** Contains only the package recipes (`pspec.xml`, `actions.py`) added or modified from Pisi Linux for `repo.kedilinux.org`.
+* **Upstream Packages:** The binary repository mirrors `stable2.pisilinux.org`. Unmodified upstream recipes live in [`pisilinux/main`](https://github.com/pisilinux/main) and [`pisilinux/core`](https://github.com/pisilinux/core).
+
+### Getting Started
+
+* **Download ISOs:** Grab stable Base or graphical LXQt images from [`iso.kedilinux.org`](https://iso.kedilinux.org).
+* **Repository Setup:** Import `kedi.asc` into your root keyring before using `repo.kedilinux.org`.
+* **Bug Reports:** Kedi GNU/Linux is still a young project—report bugs in the [Issues](../../issues) tab.
+
+---
+
+<a id="türkçe"></a>
+
+## Türkçe
+
+### Genel Bakış
+
+* **Sistem:** Eski ve düşük donanımlı bilgisayarları hedefleyen, basit bir `PID 1` (OpenRC) ve LXQt masaüstü sunan Pisi GNU/Linux çatalı.
+* **Bu Depo:** Yalnızca Pisi Linux'tan eklenmiş veya modifiye edilmiş paketlerin tariflerini (`pspec.xml`, `actions.py`) içerir (`repo.kedilinux.org`).
+* **Üst Kaynak Paketler:** İkili depo `stable2.pisilinux.org` yansımasını içerir. Değiştirilmemiş paket tarifleri [`pisilinux/main`](https://github.com/pisilinux/main) ve [`pisilinux/core`](https://github.com/pisilinux/core) depolarındadır.
+
+### Başlangıç
+
+* **ISO İndirme:** Kararlı Base veya grafiksel kurulumlu LXQt kalıplarını [`iso.kedilinux.org`](https://iso.kedilinux.org) adresinden indirebilirsiniz.
+* **Depo Kullanımı:** `repo.kedilinux.org` deposunu kullanmadan önce `kedi.asc` anahtarını `root` anahtarlığına aktarın.
+* **Hata Bildirimi:** Kedi GNU/Linux henüz genç bir projedir; karşılaştığınız sorunları [Issues](../../issues) sekmesinden bildirebilirsiniz.
