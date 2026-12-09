@@ -1,0 +1,2 @@
+key "Ctrl+Space" sh -c "icesh if -class 'app-select.App-select' then activate else runonce app-select"
+key "Alt+F2" app-select

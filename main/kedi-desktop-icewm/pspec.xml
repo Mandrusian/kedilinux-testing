@@ -1,0 +1,76 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://www.pisilinux.org/projeler/pisi/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>kedi-desktop-icewm</Name>
+        <Homepage>https://kedilinux.org</Homepage>
+        <Packager>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Packager>
+        <License>GPLv3</License>
+        <IsA>data</IsA>
+        <Summary>Kedilinux IceWM theme</Summary>
+        <Description>Default kedilinux IceWM dark theme, keybindings, app-select, icewm menu.</Description>
+        <Archive sha1sum="75d3ae1bd71a14b942bb07c9f7bf993ada62d0a1" type="targz">https://repo.kedilinux.org/src/kedi-desktop-icewm.tar.gz</Archive>
+    </Source>
+    <Package>
+        <Name>kedi-desktop-icewm</Name>
+        <RuntimeDependencies>
+                <Dependency>xorg-server</Dependency>
+                <Dependency>icewm</Dependency>
+                <Dependency>app-select</Dependency>
+                <Dependency>lxterminal</Dependency>
+                <Dependency>mousepad</Dependency>
+                <Dependency>volumeicon</Dependency>
+                <Dependency>iwd-applet-xembed</Dependency>
+                <Dependency>papirus-icon-theme</Dependency>
+        </RuntimeDependencies>
+        <Files>
+                <Path fileType="config">/etc/icewm</Path>
+                <Path fileType="data">/usr/share/backgrounds</Path>
+                <Path fileType="data">/usr/share/themes</Path>
+                <Path fileType="config">/etc/gtk-3.0/settings.ini</Path>
+        </Files>
+        <AdditionalFiles>
+                <AdditionalFile owner="root" permission="0644" target="/etc/gtk-3.0/settings.ini">settings.ini</AdditionalFile>
+        </AdditionalFiles>
+    </Package>
+    <History> 
+        <Update release="5">
+            <Date>2026-12-06</Date>
+            <Version>2</Version>
+            <Comment>Set Papirus-Dark as the GTK icon theme</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="4">
+            <Date>2026-12-06</Date>
+            <Version>2</Version>
+            <Comment>Fix file permissions in the source tarball</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="3">
+            <Date>2026-12-06</Date>
+            <Version>2</Version>
+            <Comment>Fix gtk theme issue</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="2">
+            <Date>2026-12-06</Date>
+            <Version>2</Version>
+            <Comment>Fix gtk theme issue</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="1">
+            <Date>2026-12-06</Date>
+            <Version>1</Version>
+            <Comment>First release</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+    </History>
+</PISI>
