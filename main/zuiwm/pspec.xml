@@ -3,7 +3,7 @@
 <PISI>
     <Source>
         <Name>zuiwm</Name>
-        <Homepage>https://kedi.repo.mandrusia.tech</Homepage>
+        <Homepage>https://kedi.repo.mandrusia.com</Homepage>
         <Packager>
             <Name>Xavi</Name>
             <Email>x10zxc13@gmail.com</Email>
@@ -13,7 +13,7 @@
         <PartOf>x11.misc</PartOf>
         <Summary>ZuiWM, a light and modern X11 window manager</Summary>
         <Description>ZuiWM is a minimalist X11 window manager with a panel, app menu, system tray and notifications, written in Rust without GTK or Qt. Start it from a text console with startzui.</Description>
-        <Archive sha1sum="8f3e9f443f329851e29dd94a7431ad9b2df35106" type="targz">https://kedi.repo.mandrusia.tech/src/zuiwm-0.4.0.tar.gz</Archive>
+        <Archive sha1sum="8f3e9f443f329851e29dd94a7431ad9b2df35106" type="targz">https://kedi.repo.mandrusia.com/src/zuiwm-0.4.0.tar.gz</Archive>
         <BuildDependencies>
             <Dependency>rust</Dependency>
         </BuildDependencies>
