@@ -12,7 +12,7 @@
         <IsA>app:gui</IsA>
         <Summary>A fast, light terminal for Wayland and X11.</Summary>
         <Description>A fast, light terminal for Wayland and X11 with kitty graphics, built for pictures and video under the text.</Description>
-        <Archive sha1sum="3447c7357f991854fdd0f23cea8436a81a0c0ed7" type="targz">cd</Archive>
+        <Archive sha1sum="3447c7357f991854fdd0f23cea8436a81a0c0ed7" type="targz">https://github.com/tarilka0gg/underterm/archive/refs/tags/v1.4.0.tar.gz</Archive>
         <BuildDependencies>
             <Dependency>ncurses</Dependency>
             <Dependency>zlib-devel</Dependency>
@@ -73,7 +73,7 @@
         <Update release="2">
             <Date>2026-12-28</Date>
             <Version>1.4.0</Version>
-            <Comment>Version bump.</Comment>
+            <Comment>Ver. bump</Comment>
             <Name>Lemi Sander</Name>
             <Email>kedilinux@tuta.com</Email>
         </Update>
