@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("iptables", "/etc/init.d")
+    pass

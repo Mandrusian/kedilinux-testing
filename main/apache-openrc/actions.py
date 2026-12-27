@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("httpd", "/etc/init.d")
+    pass

@@ -13,4 +13,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("sshd", "/etc/init.d")
+    pass

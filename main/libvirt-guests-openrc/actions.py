@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("libvirt-guests", "/etc/init.d")
+    pass

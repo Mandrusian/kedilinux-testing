@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("lxdm", "/etc/init.d")
+    pass

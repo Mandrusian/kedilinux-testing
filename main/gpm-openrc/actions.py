@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("gpm", "/etc/init.d")
+    pass

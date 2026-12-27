@@ -13,5 +13,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("mkinitcpio-openrc", "/etc/init.d")
-    pisitools.rename("/etc/init.d/mkinitcpio-openrc", "mkinitcpio")
+    pass

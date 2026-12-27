@@ -10,5 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("avahi-daemon", "/etc/init.d")
-    pisitools.doexe("avahi-dnsconfd", "/etc/init.d")
+    pass

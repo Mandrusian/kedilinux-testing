@@ -13,4 +13,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("vixie-cron", "/etc/init.d")
+    pass

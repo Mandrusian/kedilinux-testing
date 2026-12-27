@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("irqbalance", "/etc/init.d")
+    pass

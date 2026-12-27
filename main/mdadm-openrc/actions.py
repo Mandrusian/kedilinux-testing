@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("mdadm", "/etc/init.d")
+    pass

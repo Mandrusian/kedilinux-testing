@@ -1,6 +1,0 @@
-#!/bin/sh
-# As Kedi GNU/Linux has no systemd services, pipewire must be started manually.
-pipewire &
-sleep 1
-wireplumber &
-exec pipewire-pulse

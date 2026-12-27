@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("dnscrypt-proxy", "/etc/init.d")
+    pass

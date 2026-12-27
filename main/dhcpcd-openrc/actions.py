@@ -13,4 +13,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("dhcpcd", "/etc/init.d")
+    pass

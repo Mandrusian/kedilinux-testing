@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("smb", "/etc/init.d")
+    pass

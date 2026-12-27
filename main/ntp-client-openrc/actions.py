@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("ntp-client", "/etc/init.d")
+    pass

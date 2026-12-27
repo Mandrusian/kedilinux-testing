@@ -13,8 +13,6 @@ def setup():
 def build():
     pass
 
-WorkDir = "kedi-desktop-icewm"
-
 def install():
     pisitools.insinto("/etc/icewm", ".icewm/*")
     pisitools.doexe(".icewm/startup", "/etc/icewm")

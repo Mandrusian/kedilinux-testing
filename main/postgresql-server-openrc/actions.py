@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("postgresql-server", "/etc/init.d")
+    pass

@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("auditd", "/etc/init.d")
+    pass

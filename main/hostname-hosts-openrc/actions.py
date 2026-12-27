@@ -10,4 +10,4 @@ def build():
     pass
 
 def install():
-    pisitools.doexe("hostname-hosts", "/etc/init.d")
+    pass
