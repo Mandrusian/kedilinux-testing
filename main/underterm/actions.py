@@ -17,6 +17,5 @@ def build():
     autotools.make("CC=gcc")
 
 def install():
-    shelltools.export("TERMINFO", "%s/usr/share/terminfo" % get.installDIR())
     autotools.rawInstall("PREFIX=/usr DESTDIR=%s" % get.installDIR())
     pisitools.dodoc("LICENSE", "README.md")

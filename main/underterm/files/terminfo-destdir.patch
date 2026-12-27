@@ -1,0 +1,5 @@
+--- Makefile
++++ Makefile
+@@ -94 +94 @@
+-       tic -sx underterm.info
++       tic -sx -o $(DESTDIR)$(PREFIX)/share/terminfo underterm.info
