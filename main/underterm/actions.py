@@ -13,7 +13,7 @@ from pisi.actionsapi import get
 def setup():
     pass
 
-def build()
+def build():
     autotools.make("CC=gcc"):
 
 def install():
