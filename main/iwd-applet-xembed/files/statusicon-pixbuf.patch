@@ -1,0 +1,20 @@
+--- src/tray-statusicon.c
++++ src/tray-statusicon.c
+@@ -67,10 +67,16 @@
+ {
+   char *icon = menu_status_icon(t->client);
+   char *title = menu_status_text(t->client);
++  GdkRGBA fg = { 0.847, 0.847, 0.847, 1.0 };
++  GtkIconInfo *info = gtk_icon_theme_lookup_icon(gtk_icon_theme_get_default(), icon, 24, 0);
++  GdkPixbuf *pixbuf = info ? gtk_icon_info_load_symbolic(info, &fg, NULL, NULL, NULL, NULL, NULL) : NULL;
+ 
+-  gtk_status_icon_set_from_icon_name(t->icon, icon);
++  gtk_status_icon_set_from_pixbuf(t->icon, pixbuf);
+   gtk_status_icon_set_tooltip_text(t->icon, title);
+ 
++  g_clear_object(&pixbuf);
++  g_clear_object(&info);
++
+   g_free(icon);
+   g_free(title);
+ 
