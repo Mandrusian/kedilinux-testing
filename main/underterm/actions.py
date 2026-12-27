@@ -14,7 +14,7 @@ def setup():
     pass
 
 def build():
-    autotools.make("CC=gcc"):
+    autotools.make("CC=gcc")
 
 def install():
     shelltools.export("TERMINFO", "%s/usr/share/terminfo" % get.installDIR())
