@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://www.pisilinux.org/projeler/pisi/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>underterm</Name>
+        <Homepage>https://github.com/tarilka0gg/underterm</Homepage>
+        <Packager>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Packager>
+        <License>MIT</License>
+        <IsA>app:gui</IsA>
+        <Summary>A fast, light terminal for Wayland and X11.</Summary>
+        <Description>A fast, light terminal for Wayland and X11 with kitty graphics, built for pictures and video under the text.</Description>
+        <Archive sha1sum="68d038f95d0c5e6485875b82ef8505d312c031cd" type="targz">https://github.com/tarilka0gg/underterm/archive/refs/tags/v1.3.6.tar.gz</Archive>
+        <BuildDependencies>
+            <Dependency>ncurses</Dependency>
+            <Dependency>zlib-devel</Dependency>
+            <Dependency>imlib2-devel</Dependency>
+            <Dependency>libX11-devel</Dependency>
+            <Dependency>libxcb-devel</Dependency>
+            <Dependency>libXft-devel</Dependency>
+            <Dependency>libXext-devel</Dependency>
+            <Dependency>freetype-devel</Dependency>
+            <Dependency>harfbuzz-devel</Dependency>
+            <Dependency>libXrender-devel</Dependency>
+            <Dependency>fontconfig-devel</Dependency>
+            <Dependency>python3</Dependency>
+            <Dependency>pixman-devel</Dependency>
+            <Dependency>libpng-devel</Dependency>
+            <Dependency>wayland-devel</Dependency>
+            <Dependency>wayland-client</Dependency>
+            <Dependency>wayland-cursor</Dependency>
+            <Dependency>libxkbcommon-devel</Dependency>
+            <Dependency>wayland-protocols</Dependency>
+            <Dependency>wayland-protocols-devel</Dependency>
+        </BuildDependencies>
+    </Source>
+    <Package>
+        <Name>underterm</Name>
+        <Files>
+            <Path fileType="executable">/usr/bin</Path>
+            <Path fileType="data">/usr/share</Path>
+            <Path fileType="man">/usr/share/man</Path>
+            <Path fileType="doc">/usr/share/doc</Path>
+        </Files>
+        <AdditionalFiles>
+            <AdditionalFile owner="root" permission="0644" target="/usr/share/applications/underterm-x11.desktop">underterm-x11.desktop</AdditionalFile>
+        </AdditionalFiles>
+        <RuntimeDependencies>
+            <Dependency>zlib</Dependency>
+            <Dependency>imlib2</Dependency>
+            <Dependency>libX11</Dependency>
+            <Dependency>libxcb</Dependency>
+            <Dependency>libXft</Dependency>
+            <Dependency>libXext</Dependency>
+            <Dependency>freetype</Dependency>
+            <Dependency>harfbuzz</Dependency>
+            <Dependency>libXrender</Dependency>
+            <Dependency>fontconfig</Dependency>
+            <Dependency>xdg-utils</Dependency>
+            <Dependency>pixman</Dependency>
+            <Dependency>libpng</Dependency>
+            <Dependency>libxkbcommon</Dependency>
+            <Dependency>wayland-client</Dependency>
+            <Dependency>wayland-cursor</Dependency>
+        </RuntimeDependencies>
+    </Package>
+    <History>
+        <Update release="1">
+            <Date>2026-12-27</Date>
+            <Version>1.3.6</Version>
+            <Comment>First release</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+    </History>
+</PISI>

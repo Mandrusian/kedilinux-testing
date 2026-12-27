@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=underterm (X11)
+GenericName=Terminal
+GenericName[tr]=Uçbirim
+Comment=A fast terminal with pictures under the text
+Comment[tr]=Metnin altında resim gösterebilen hızlı bir uçbirim
+Exec=underterm-x11
+Icon=underterm
+Terminal=false
+Categories=System;TerminalEmulator;
+StartupWMClass=underterm
+Keywords=shell;prompt;command;commandline;
