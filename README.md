@@ -1,4 +1,7 @@
-![Kedi GNU/Linux](static/kedi-logo-white.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kedilinux/branding/main/kedi-logo-white.png">
+  <img alt="Kedi GNU/Linux" src="https://raw.githubusercontent.com/kedilinux/branding/main/kedi-logo-black.png">
+</picture>
 
  Kedi GNU/Linux paket tarifleri: OpenRC tabanlı bir Pisi Linux çatalı. Bu depo yalnızca Pisi Linux'tan eklenmiş ve/veya modifiye edilmiş paketleri içerir, ve Kedi GNU/Linux'un ikili deposu stable2.pisilinux.org'un yansımasıdır. Pisi GNU/Linux paket tariflerini https://github.com/pisilinux/main ve https://github.com/pisilinux/core depolarında bulabilirsin.
 
