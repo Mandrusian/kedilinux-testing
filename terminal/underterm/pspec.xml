@@ -35,9 +35,6 @@
             <Dependency>wayland-protocols</Dependency>
             <Dependency>wayland-protocols-devel</Dependency>
         </BuildDependencies>
-        <Patches>
-            <Patch level="0">terminfo-destdir.patch</Patch>
-        </Patches>
     </Source>
     <Package>
         <Name>underterm</Name>
