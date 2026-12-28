@@ -1,0 +1,146 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PISI SYSTEM "https://www.pisilinux.org/projeler/pisi/pisi-spec.dtd">
+<PISI>
+    <Source>
+        <Name>kedi-installer</Name>
+        <Homepage>https://kedilinux.org</Homepage>
+        <Packager>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Packager>
+        <License>GPLv3</License>
+        <IsA>data</IsA>
+        <PartOf>system.installer</PartOf>
+        <Summary>kedi-installer is the calamares for Kedi GNU/Linux</Summary>
+        <Description>kedi-installer contains the Calamares settings, branding and live-session permissions for the Kedi GNU/Linux live ISO. Calamares removes it after installing.</Description>
+        <Archive sha1sum="8704b65984d14c2e1d3acf1862efdaee89265f5d" type="targz">https://github.com/kedilinux/kedi-installer/archive/refs/tags/1.0.tar.gz</Archive>
+    </Source>
+    <Package>
+        <Name>kedi-installer</Name>
+        <RuntimeDependencies>
+            <Dependency>lightdm</Dependency>
+            <Dependency>Calamares</Dependency>
+            <Dependency>squashfs-tools</Dependency>
+            <Dependency>xinit</Dependency>
+        </RuntimeDependencies>
+        <Files>
+            <Path fileType="config">/etc</Path>
+            <Path fileType="executable">/usr/bin</Path>
+            <Path fileType="data">/usr/share</Path>
+        </Files>
+    </Package>
+    <History>
+        <Update release="16">
+            <Date>2026-12-27</Date>
+            <Version>1.0</Version>
+            <Comment>Update archives for restructures in source repos.</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="15">
+            <Date>2026-12-22</Date>
+            <Version>15</Version>
+            <Comment>Ver. bump</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="14">
+            <Date>2026-12-12</Date>
+            <Version>14</Version>
+            <Comment>light background to match the installer, images fitted with the text as a caption underneath</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="13">
+            <Date>2026-12-12</Date>
+            <Version>13</Version>
+            <Comment>Fix slideshow text colour and layout</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="12">
+            <Date>2026-12-11</Date>
+            <Version>12</Version>
+            <Comment>Ver. bump</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="11">
+            <Date>2026-12-11</Date>
+            <Version>11</Version>
+            <Comment>Ver. bump</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="10">
+            <Date>2026-11-28</Date>
+            <Version>10</Version>
+            <Comment>Ver. bump</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="9">
+            <Date>2026-11-21</Date>
+            <Version>9</Version>
+            <Comment>Fix kernel parameter issue</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="8">
+            <Date>2026-11-21</Date>
+            <Version>8</Version>
+            <Comment>Fix branding.desc issue</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="7">
+            <Date>2026-11-17</Date>
+            <Version>7</Version>
+            <Comment>Fix sha1 for new fix</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="6">
+            <Date>2026-11-17</Date>
+            <Version>6</Version>
+            <Comment>Fix polkit issue</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="5">
+            <Date>2026-11-17</Date>
+            <Version>5</Version>
+            <Comment>Prepare for new iso</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="4">
+            <Date>2026-11-17</Date>
+            <Version>4</Version>
+            <Comment>Copy the chosen hostname and LANG where OpenRC reads them, drop networkcfg</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="3">
+            <Date>2026-11-15</Date>
+            <Version>3</Version>
+            <Comment>Fix encryption issue</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+        <Update release="2">
+            <Date>2026-11-15</Date>
+            <Version>2</Version>
+            <Comment>add xinit dep</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>    
+        <Update release="1">
+            <Date>2026-11-15</Date>
+            <Version>1</Version>
+            <Comment>First release, for Kedi Linux</Comment>
+            <Name>Lemi Sander</Name>
+            <Email>kedilinux@tuta.com</Email>
+        </Update>
+    </History>
+</PISI>

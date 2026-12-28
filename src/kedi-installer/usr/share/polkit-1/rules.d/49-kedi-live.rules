@@ -1,3 +1,0 @@
-polkit.addRule(function(action, subject) {
-    if (subject.user == "kedi") return polkit.Result.YES;
-});
