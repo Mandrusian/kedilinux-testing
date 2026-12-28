@@ -10,6 +10,7 @@
         </Packager>
         <License>GPLv3</License>
         <IsA>data</IsA>
+        <PartOf>desktop.environment.icewm</PartOf>
         <Summary>Kedilinux IceWM theme</Summary>
         <Description>Default kedilinux IceWM dark theme, keybindings, app-select, icewm menu.</Description>
         <Archive sha1sum="3ff7de41cc60e60cbf2c3a9335d7dd07d0f94cc8" type="targz">https://github.com/kedilinux/kedi-desktop-icewm/archive/refs/tags/1.1.tar.gz</Archive>

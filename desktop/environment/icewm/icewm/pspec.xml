@@ -9,6 +9,7 @@
             <Email>erkanisik@pisilinux.org</Email>
         </Packager>
         <License>LGPLv2</License>
+        <PartOf>desktop.environment.icewm</PartOf>
         <Summary>Window Manager designed for speed, usability, and consistency</Summary>
         <Description>Window Manager designed for speed, usability, and consistency</Description>
         <Archive sha1sum="eea94e9349366349f2f94e8c26df1df7aed6bda3" type="targz">
