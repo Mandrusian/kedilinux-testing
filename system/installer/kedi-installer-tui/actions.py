@@ -14,4 +14,4 @@ def build():
 
 def install():
     pisitools.doexe("kedi-install", "/usr/bin")
-    pisitools.dodoc("LICENSE", "README")
+    pisitools.dodoc("LICENSE", "README.md")
